@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "pickupme",
+  "version": "${version}",
+  "name": "Pick Up Me (UNOFFICIAL)",
+  "description": "Pick up other players by interacting with an empty hand.",
+  "authors": [
+    "ForwarD NerN"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Pick-Up-Me-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Pick-Up-Me-1.21.1-Fabric-Port/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/pickupme/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.nern.pickupme.PickUpMe"
+    ]
+  },
+  "mixins": [
+    "pickupme.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "breaks": {
+    "playerladder": "*"
+  }
+}
