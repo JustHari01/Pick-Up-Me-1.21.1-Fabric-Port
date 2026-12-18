@@ -14,7 +14,7 @@ public abstract class PassengerPositionMixin {
     private void pickupme$positionPassenger(Entity.PositionUpdater updater, Entity passenger, double x, double y, double z) {
         // Minecraft 1.20.1 returned -0.35 for the player height offset.
         if (passenger instanceof PlayerEntity && passenger.getWorld().isClient
-                && passenger == MinecraftClient.getInstance().player
+                && passenger.getVehicle() == MinecraftClient.getInstance().player
                 && MinecraftClient.getInstance().options.getPerspective().isFirstPerson()) {
             y += 0.35;
         }
